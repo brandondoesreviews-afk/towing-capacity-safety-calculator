@@ -1,0 +1,5 @@
+{
+  "name": "Towing Capacity Safety Calculator",
+  "description": "Real world towing and payload estimate with safety margins.",
+  "requestFramePermissions": []
+}
